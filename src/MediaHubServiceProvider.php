@@ -64,7 +64,7 @@ class MediaHubServiceProvider extends ServiceProvider
 
         if ($this->app->routesAreCached()) return;
 
-        Route::middleware(['nova', Authorize::class])
+        Route::middleware(['nova:api', Authorize::class])
             ->group(__DIR__ . '/../routes/api.php');
     }
 }
