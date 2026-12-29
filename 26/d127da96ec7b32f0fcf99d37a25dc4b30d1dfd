@@ -1,0 +1,21 @@
+CHANGELOG.md
+  s_a4a8fb4fc0e410::t_606c24c043ce07 8-13
+src/MediaHubServiceProvider.php
+  s_a4a8fb4fc0e410::t_8520dd160b40c9 67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "26d127da96ec7b32f0fcf99d37a25dc4b30d1dfd",
+  "prompts": {},
+  "sessions": {
+    "s_a4a8fb4fc0e410": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4929298d-cde9-454e-9e3b-971933e11a30",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Tarvo Reinpalu <tarvo@versioon.ee>"
+    }
+  }
+}
